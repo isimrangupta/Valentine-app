@@ -45,7 +45,7 @@ const ResultApp = () => {
         <video src={coupleVideo} autoPlay loop muted className="rounded-xl w-full mb-4" />
 
         <p className="text-sm sm:text-base text-pink-500 italic leading-relaxed">
-          🌸 “From this moment till forever 💕,<br />
+          🌸From this moment till forever 💕,<br />
           my heart beats only for you 💫 —<br />
           every smile, every dream, every love story…<br />
           begins and ends with us 💖✨🌹
